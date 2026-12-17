@@ -1,0 +1,316 @@
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+    color: #F1F5F9;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 12px;
+    border: 1px solid #27272A;
+    border-radius: 16px;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #172554;
+    color: white;
+    padding: 18px 20px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+header div {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+header img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 6px;
+}
+
+header h1 {
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+/* CONTENEDOR PRINCIPAL */
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    align-items: stretch;
+}
+
+/* SLOGAN Y TEXTO DESCRIPTIVO */
+main > h2 {
+    grid-column: 1;
+    color: #38BDF8;
+    font-size: 15px;
+    font-weight: normal;
+    padding: 0 8px;
+}
+
+main > p {
+    grid-column: 2;
+    text-align: right;
+    color: #F1F5F9;
+    font-size: 14px;
+    padding: 0 8px;
+}
+
+/* SECCIONES (tarjetas) */
+section {
+    background-color: #333333;
+    border: 1px solid #525252;
+    border-radius: 10px;
+    padding: 16px 8px 8px;
+}
+
+section h2 {
+    color: #F1F5F9;
+    font-size: 18px;
+    margin: 0 8px 12px;
+}
+
+/* Registrar ciudad */
+section:nth-of-type(1) {
+    grid-column: 1;
+}
+
+/* Registrar conexión */
+section:nth-of-type(2) {
+    grid-column: 2;
+}
+
+/* Mostrar mejor ruta */
+section:nth-of-type(3) {
+    grid-column: 1 / 3;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 8px;
+    padding: 16px 8px 12px;
+}
+
+/* FORMULARIOS */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 8px 8px;
+}
+
+section:nth-of-type(2) form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+section:nth-of-type(2) form > div:nth-child(3),
+section:nth-of-type(2) form > button {
+    grid-column: 1 / 3;
+}
+
+label {
+    display: block;
+    font-size: 12px;
+    color: #CBD5E1;
+    margin-bottom: 4px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px 12px;
+    background-color: #000000;
+    color: #F1F5F9;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+input::placeholder {
+    color: #CBD5E1;
+}
+
+input:focus,
+select:focus {
+    box-shadow: 0 0 0 2px #2563EB;
+}
+
+/* BOTONES */
+button {
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #1D4ED8;
+}
+
+/* DENTRO DE "MOSTRAR MEJOR RUTA" */
+section:nth-of-type(3) > h2 {
+    grid-column: 1 / 3;
+    margin-bottom: 4px;
+}
+
+section:nth-of-type(3) > div {
+    padding: 0 8px;
+}
+
+/* origen y destino */
+section:nth-of-type(3) > div:nth-of-type(1) {
+    grid-column: 1;
+}
+
+section:nth-of-type(3) > div:nth-of-type(2) {
+    grid-column: 2;
+}
+
+/* resultados */
+section:nth-of-type(3) > div:nth-of-type(3) {
+    grid-column: 1;
+    background-color: #000000;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 0 8px;
+}
+
+/* gráfica */
+section:nth-of-type(3) > div:nth-of-type(4) {
+    grid-column: 2;
+    background-color: #000000;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 0 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+/* botón calcular */
+section:nth-of-type(3) > button {
+    grid-column: 1 / 3;
+    margin: 0 8px;
+}
+
+/* recomendación */
+section:nth-of-type(3) > div:nth-of-type(5) {
+    grid-column: 1 / 3;
+    background-color: #000000;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 0 8px;
+}
+
+/* TEXTOS DE RESULTADOS */
+section h3 {
+    color: #F1F5F9;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+#rutaDirecta,
+#mejorRuta,
+#distanciaTotal,
+#recomendacion {
+    font-size: 14px;
+    color: #CBD5E1;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+#recomendacion {
+    margin-bottom: 0;
+}
+
+#graficaRuta {
+    flex: 1;
+    min-height: 120px;
+    border: 1px dashed #525252;
+    border-radius: 8px;
+    padding: 8px;
+    color: #CBD5E1;
+    font-size: 14px;
+}
+
+#graficaRuta svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.lista-conexiones {
+    text-align: left;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #525252;
+}
+
+.lista-conexiones h3 {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.lista-conexiones p {
+    font-size: 13px;
+    color: #CBD5E1;
+    margin-bottom: 3px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    body {
+        margin: 10px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    main > h2,
+    main > p,
+    section:nth-of-type(1),
+    section:nth-of-type(2),
+    section:nth-of-type(3) {
+        grid-column: 1;
+    }
+
+    main > p {
+        text-align: left;
+    }
+
+    section:nth-of-type(2) form {
+        grid-template-columns: 1fr;
+    }
+
+    section:nth-of-type(2) form > div:nth-child(3),
+    section:nth-of-type(2) form > button {
+        grid-column: 1;
+    }
+
+    section:nth-of-type(3) {
+        grid-template-columns: 1fr;
+    }
+
+    section:nth-of-type(3) > * {
+        grid-column: 1 !important;
+    }
+}

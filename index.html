@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Red de Rutas - Logística</title>
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <div>
+            <img src="img/logo.png" alt="Logo">
+            <h1>Red de Rutas</h1>
+        </div>
+
+    </header>
+
+    <main>
+    <h2>Conecta ciudades, encuentra el camino más corto</h2>
+    <p>Representa conexiones entre ciudades y descubre las rutas más eficientes mediante el cálculo de distancias.</p>
+
+        <!-- Registro de ciudades -->
+        <section>
+            <h2>Registrar Ciudad</h2>
+
+            <form>
+                <label for="nombreCiudad">Ingrese nombre de la ciudad:</label>
+                <input type="text" id="nombreCiudad" placeholder="Nombre de la ciudad">
+
+                <button type="button">Registrar ciudad</button>
+            </form>
+        </section>
+
+        <!-- Registro de conexiones -->
+        <section>
+            <h2>Registrar Conexión</h2>
+
+            <form>
+                <div>
+                    <label for="puntoA">Punto A:</label>
+                    <select id="puntoA">
+                        <option value="">Seleccione una ciudad</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="puntoB">Punto B:</label>
+                    <select id="puntoB">
+                        <option value="">Seleccione una ciudad</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="distancia">Distancia (km):</label>
+                    <input type="number" id="distancia" placeholder="Ingrese kilómetros">
+                </div>
+
+                <button type="button">Guardar conexión</button>
+            </form>
+        </section>
+
+        <!-- Mostrar mejor ruta -->
+        <section>
+            <h2>Mostrar Mejor Ruta</h2>
+
+            <div>
+                <label for="origen">Punto de partida:</label>
+                <select id="origen">
+                    <option value="">Seleccione una ciudad</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="destino">Destino:</label>
+                <select id="destino">
+                    <option value="">Seleccione una ciudad</option>
+                </select>
+            </div>
+
+            <!-- Resultados -->
+            <div>
+                <h3>Ruta directa</h3>
+                <p id="rutaDirecta">Distancia: -- km</p>
+
+                <h3>Mejor ruta</h3>
+                <p id="mejorRuta">Recorrido: --</p>
+                <p id="distanciaTotal">Distancia total: -- km</p>
+            </div>
+
+            <!-- Gráfica de la ruta -->
+            <div>
+                <h3>Gráfica de ruta</h3>
+                <div id="graficaRuta"></div>
+            </div>
+
+            <button type="button">Calcular ruta</button>
+
+            <!-- Recomendación -->
+            <div>
+                <h3>Recomendación</h3>
+                <p id="recomendacion">
+                    Aquí se mostrará la recomendación de la mejor ruta.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
